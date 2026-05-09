@@ -19,9 +19,9 @@ const Jobs = () => {
   return (
     <>
       <Helmet>
-        <title>Jobs • Learn Django & React</title>
-        <meta name="twitter:title" content="Jobs • Learn Django & React" />
-        <link rel="canonical" href="https://learndjangoreact.com/account" />
+        <title>Jobs • Cyantype</title>
+        <meta name="twitter:title" content="Jobs • Cyantype" />
+        <link rel="canonical" href="https://cyantype.press/account" />
       </Helmet>
       {loggedIn ?
         <>
@@ -46,7 +46,7 @@ const Jobs = () => {
 
                 <EmailSubscribe />
 
-                <p>Hiring? <a href="mailto:jesse@learndjangoreact.com">Contact us via email</a></p>
+                <p>Hiring? <a href="mailto:jesse@cyantype.press">Contact us via email</a></p>
               </section>
             </div>
           </div>

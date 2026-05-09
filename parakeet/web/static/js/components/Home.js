@@ -17,9 +17,9 @@ const Home = ({ onSignUpSuccess, onLoginSuccess }) => {
   return (
     <>
       <Helmet>
-        <title>Learn Django & React</title>
-        <meta name="twitter:title" content="Learn Django & React" />
-        <link rel="canonical" href="https://learndjangoreact.com" />
+        <title>Cyantype</title>
+        <meta name="twitter:title" content="Cyantype" />
+        <link rel="canonical" href="https://cyantype.press" />
       </Helmet>
       {loggedIn ?
         <>

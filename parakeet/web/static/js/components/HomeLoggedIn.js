@@ -42,7 +42,7 @@ const HomeLoggedIn = () => {
               </g>
             </svg>
           </div>
-          <h1>Learn Django & React</h1>
+          <h1>Cyantype</h1>
           <p className="cover-text">Build something new with Django, React, Stripe, and SendGrid.</p>
           {/*<p className="cover-text">Build something new with Django, React, Stripe, and SendGrid. Deploy on Heroku and AWS and earn recurring revenue!</p>*/}
           <Link className="cover-button cover-button-full" to="/tutorial">Get started</Link>

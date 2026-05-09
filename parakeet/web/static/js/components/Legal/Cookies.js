@@ -37,10 +37,10 @@ export default class Cookies extends React.Component {
             <HeaderLoggedOut />
           }
           <Helmet>
-            <title>Cookie Policy • Learn Django & React</title>
-            <meta property="og:title" content="Cookie Policy • Learn Django & React" />
-            <meta property="og:url" content="https://learndjangoreact.com/cookies" />
-            <link rel="canonical" href={`https://learndjangoreact.com/cookies`} />
+            <title>Cookie Policy • Cyantype</title>
+            <meta property="og:title" content="Cookie Policy • Cyantype" />
+            <meta property="og:url" content="https://cyantype.press/cookies" />
+            <link rel="canonical" href={`https://cyantype.press/cookies`} />
           </Helmet>
           <div className="page">
             <div className="container">
@@ -55,7 +55,7 @@ export default class Cookies extends React.Component {
                     <h1>Cookie Policy</h1>
                   </div>
                   <div className="page-text">
-                    <p>We use cookies to help improve your experience of <a href="https://learndjangoreact.com">https://learndjangreact.com</a>. This cookie policy is part of Learn Django & React's privacy policy, and covers the use of cookies between your device and our site. We also provide basic information on third-party services we may use, who may also use cookies as part of their service, though they are not covered by our policy.</p>
+                    <p>We use cookies to help improve your experience of <a href="https://cyantype.press">https://learndjangreact.com</a>. This cookie policy is part of Cyantype's privacy policy, and covers the use of cookies between your device and our site. We also provide basic information on third-party services we may use, who may also use cookies as part of their service, though they are not covered by our policy.</p>
                     <p>If you don’t wish to accept cookies from us, you should instruct your browser to refuse cookies from <a href="https://learndjangreact.com">https://learndjangreact.com</a>, with the understanding that we may be unable to provide you with some of your desired content and services.</p>
                     <h3>What is a cookie?</h3>
                     <p>A cookie is a small piece of data that a website stores on your device when you visit, typically containing information about the website itself, a unique identifier that allows the site to recognize your web browser when you return, additional data that serves the purpose of the cookie, and the lifespan of the cookie itself.</p>

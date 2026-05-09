@@ -23,7 +23,7 @@ const SocialAuth = ({socialAuthButtonText}) => {
     var githubClientId = '8c5f938e8fec9ff9a09f';
     // var twitterClientId = 'bmptTVJ0RHFpV0pVOWtRYnpCUWg6MTpjaQ';
     // var googleClientId = '481856468744-l8ndlrkpdthgq3rlgr150ikoohuo8iil.apps.googleusercontent.com';
-    var redirectDomain = 'https://learndjangoreact.com';
+    var redirectDomain = 'https://cyantype.press';
   }
 
   // const search = useLocation().search;

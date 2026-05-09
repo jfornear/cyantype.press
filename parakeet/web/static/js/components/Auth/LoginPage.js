@@ -27,9 +27,9 @@ export default class LoginPage extends React.Component {
     return (
       <>
         <Helmet>
-          <title>Login • Learn Django & React</title>
-          <meta property="og:title" content="Login • Learn Django & React" />
-          <meta property="og:url" content="https://learndjangoreact.com/login" />
+          <title>Login • Cyantype</title>
+          <meta property="og:title" content="Login • Cyantype" />
+          <meta property="og:url" content="https://cyantype.press/login" />
         </Helmet>
         <HeaderLoggedOut hideMenu={true} transparent={true} />
         <div className="cover">

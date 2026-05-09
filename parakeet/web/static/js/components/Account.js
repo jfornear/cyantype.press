@@ -108,9 +108,9 @@ const Account = () => {
   return (
     <>
       <Helmet>
-        <title>Account • Learn Django & React</title>
+        <title>Account • Cyantype</title>
         <meta name="robots" content="noindex" />
-        <link rel="canonical" href="https://learndjangoreact.com/account" />
+        <link rel="canonical" href="https://cyantype.press/account" />
       </Helmet>
       <HeaderLoggedIn />
       <div className="page">
@@ -232,7 +232,7 @@ const Account = () => {
                 <h3>Support</h3>
                 <p>
                   Email{' '}
-                  <a href="mailto:jesse@learndjangoreact.com">jesse@learndjangoreact.com</a>{' '}
+                  <a href="mailto:jesse@cyantype.press">jesse@cyantype.press</a>{' '}
                   for help, Discord invites, or anything else.
                 </p>
               </section>

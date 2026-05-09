@@ -13,9 +13,9 @@ const Docs = () => {
   return (
     <>
       <Helmet>
-        <title>Docs • Learn Django & React</title>
-        <meta name="twitter:title" content="Docs • Learn Django & React" />
-        <link rel="canonical" href="https://learndjangoreact.com/docs" />
+        <title>Docs • Cyantype</title>
+        <meta name="twitter:title" content="Docs • Cyantype" />
+        <link rel="canonical" href="https://cyantype.press/docs" />
       </Helmet>
       <DocsGettingStarted />
     </>

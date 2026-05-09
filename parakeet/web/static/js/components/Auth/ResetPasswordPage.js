@@ -23,9 +23,9 @@ export default class ResetPasswordPage extends React.Component {
         <div className="cover">
           <HeaderLoggedOut hideMenu={true} transparent={true} />
           <Helmet>
-            <title>Reset Password • Learn Django & React</title>
-            <meta property="og:title" content="Reset Password • Learn Django & React" />
-            <meta property="og:url" content="https://learndjangoreact.com/reset-password" />
+            <title>Reset Password • Cyantype</title>
+            <meta property="og:title" content="Reset Password • Cyantype" />
+            <meta property="og:url" content="https://cyantype.press/reset-password" />
           </Helmet>
           <div className="container">
             <div className="">

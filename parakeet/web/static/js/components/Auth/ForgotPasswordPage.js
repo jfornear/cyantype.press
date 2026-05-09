@@ -27,9 +27,9 @@ export default class ForgotPasswordPage extends React.Component {
         <div className="cover">
           <HeaderLoggedOut hideMenu={true} transparent={true} />
           <Helmet>
-            <title>Forgot Password • Learn Django & React</title>
-            <meta property="og:title" content="Forgot Password • Learn Django & React" />
-            <meta property="og:url" content="https://learndjangoreact.com/forgot-password" />
+            <title>Forgot Password • Cyantype</title>
+            <meta property="og:title" content="Forgot Password • Cyantype" />
+            <meta property="og:url" content="https://cyantype.press/forgot-password" />
           </Helmet>
           <div className="container">
             <div className="">

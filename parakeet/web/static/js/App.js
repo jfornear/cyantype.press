@@ -16,6 +16,9 @@ import Home from './components/Home';
 import Features from './components/Tutorial/Tutorial';
 import Docs from './components/Docs/Docs';
 import DocsGettingStarted from './components/Docs/DocsGettingStarted';
+import DocsDeployToHeroku from './components/Docs/DocsDeployToHeroku';
+import DocsConfigureStripe from './components/Docs/DocsConfigureStripe';
+import DocsCustomization from './components/Docs/DocsCustomization';
 import Account from './components/Account';
 import CompleteProfile from './components/CompleteProfile';
 import ConfirmEmailSubscribePage from './components/Auth/ConfirmEmailSubscribePage';
@@ -45,6 +48,9 @@ const App = () => {
               <Route path="tutorial" element={<Features />} />
               <Route path="tutorial/:slug" element={<Features />} />
               <Route path="docs/getting-started" element={<DocsGettingStarted />} />
+              <Route path="docs/deploy-to-heroku" element={<DocsDeployToHeroku />} />
+              <Route path="docs/configure-stripe" element={<DocsConfigureStripe />} />
+              <Route path="docs/customization" element={<DocsCustomization />} />
               <Route path="docs/:slug" element={<Docs />} />
               <Route path="docs" element={<Docs />} />
               <Route path="accounts/github/login/callback/" element={<Auth authProvider={'github'} />} />

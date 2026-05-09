@@ -23,9 +23,9 @@ export default class ConfirmEmailSubscribePage extends React.Component {
         <div className="cover">
           <HeaderLoggedOut hideMenu={true} transparent={true} />
           <Helmet>
-            <title>Confirm Email • Learn Django & React</title>
-            <meta property="og:title" content="Confirm Email • Learn Django & React" />
-            <meta property="og:url" content="https://learndjangoreact.com/confirm" />
+            <title>Confirm Email • Cyantype</title>
+            <meta property="og:title" content="Confirm Email • Cyantype" />
+            <meta property="og:url" content="https://cyantype.press/confirm" />
           </Helmet>
           <div className="container">
             <div className="">

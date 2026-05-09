@@ -16,9 +16,9 @@ const Blog = () => {
   return (
     <>
       <Helmet>
-        <title>Blog • Learn Django & React</title>
-        <meta name="twitter:title" content="Blog • Learn Django & React" />
-        <link rel="canonical" href="https://learndjangoreact.com/blog" />
+        <title>Blog • Cyantype</title>
+        <meta name="twitter:title" content="Blog • Cyantype" />
+        <link rel="canonical" href="https://cyantype.press/blog" />
       </Helmet>
       {loggedIn ?
         <>

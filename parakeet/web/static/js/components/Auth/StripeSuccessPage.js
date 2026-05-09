@@ -44,7 +44,7 @@ export default class StripeSuccessPage extends React.Component {
     return (
       <>
         <Helmet>
-          <title>You're in! • Learn Django & React</title>
+          <title>You're in! • Cyantype</title>
           <meta name="robots" content="noindex" />
         </Helmet>
         <HeaderLoggedIn />
@@ -53,7 +53,7 @@ export default class StripeSuccessPage extends React.Component {
             <div className="page-centered" style={{ maxWidth: '640px', margin: '40px auto' }}>
               <h1 style={{ marginBottom: '8px' }}>You&rsquo;re in.</h1>
               <p style={{ color: '#666', marginBottom: '32px' }}>
-                Your annual subscription to Learn Django &amp; React is active.
+                Your annual subscription to Cyantype is active.
                 Here&rsquo;s what to do next:
               </p>
 
@@ -86,7 +86,7 @@ export default class StripeSuccessPage extends React.Component {
                 <li style={{ marginBottom: '16px' }}>
                   <strong>Join the private Discord.</strong> Reply to the
                   welcome email or write{' '}
-                  <a href="mailto:jesse@learndjangoreact.com">jesse@learndjangoreact.com</a>{' '}
+                  <a href="mailto:jesse@cyantype.press">jesse@cyantype.press</a>{' '}
                   for the invite link.
                 </li>
               </ol>
@@ -104,7 +104,7 @@ export default class StripeSuccessPage extends React.Component {
                 <strong>Didn&rsquo;t receive the invite?</strong> Check spam,
                 then visit your <Link to="/account">account page</Link> to
                 resend it. Still stuck? Email{' '}
-                <a href="mailto:jesse@learndjangoreact.com">jesse@learndjangoreact.com</a>.
+                <a href="mailto:jesse@cyantype.press">jesse@cyantype.press</a>.
               </div>
 
               <div style={{ marginTop: '32px', display: 'flex', gap: '12px' }}>

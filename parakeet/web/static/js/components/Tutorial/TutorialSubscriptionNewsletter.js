@@ -703,7 +703,7 @@ const TutorialSubscriptionNewsletter = () => {
         <title>Dispatch: Setup & Customization Guide</title>
         <meta name="description" content="How to set up, configure, and customize Dispatch — a self-hosted paid newsletter platform you actually own." />
         <meta property="og:title" content="Dispatch: Setup & Customization Guide" />
-        <link rel="canonical" href="https://learndjangoreact.com/tutorial" />
+        <link rel="canonical" href="https://cyantype.press/tutorial" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
       </Helmet>

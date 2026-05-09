@@ -17,9 +17,9 @@ const CompleteProfile = ({
     <div className="cover">
       {/*<HeaderNext hideBack={true} showLogo={true} nextPath={`/`} />*/}
       <Helmet>
-        <title>Complete Profile • Learn Django & React</title>
+        <title>Complete Profile • Cyantype</title>
         <meta property="og:title" content="Complete Profile • Pinjour" />
-        <meta property="og:url" content="https://learndjangoreact.com/complete-profile" />
+        <meta property="og:url" content="https://cyantype.press/complete-profile" />
       </Helmet>
       <div className="container">
         <div className="">

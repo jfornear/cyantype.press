@@ -37,10 +37,10 @@ export default class Privacy extends React.Component {
             <HeaderLoggedOut />
           }
           <Helmet>
-            <title>Privacy Policy • Learn Django & React</title>
-            <meta property="og:title" content="Privacy Policy • Learn Django & React" />
-            <meta property="og:url" content="https://learndjangoreact.com/privacy" />
-            <link rel="canonical" href={`https://learndjangoreact.com/privacy`} />
+            <title>Privacy Policy • Cyantype</title>
+            <meta property="og:title" content="Privacy Policy • Cyantype" />
+            <meta property="og:url" content="https://cyantype.press/privacy" />
+            <link rel="canonical" href={`https://cyantype.press/privacy`} />
           </Helmet>
           <div className="page">
             <div className="container">
@@ -55,7 +55,7 @@ export default class Privacy extends React.Component {
                     <h1>Privacy Policy</h1>
                   </div>
                   <div className="page-text">
-                    <p>Your privacy is important to us. It is Learn Django & React's policy to respect your privacy regarding any information we may collect from you across our website, <a href="https://learndjangoreact.com">https://learndjangoreact.com</a>, and other sites we own and operate.</p>
+                    <p>Your privacy is important to us. It is Cyantype's policy to respect your privacy regarding any information we may collect from you across our website, <a href="https://cyantype.press">https://cyantype.press</a>, and other sites we own and operate.</p>
                     <h3>1. Information we collect</h3>
                     <h4>Log data</h4>
                     <p>When you visit our website, our servers may automatically log the standard data provided by your web browser. It may include your computer’s Internet Protocol (IP) address, your browser type and version, the pages you visit, the time and date of your visit, the time spent on each page, and other details.</p>

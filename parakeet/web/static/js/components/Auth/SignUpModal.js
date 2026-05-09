@@ -60,7 +60,7 @@ export default class SignUpModal extends React.Component {
             By continuing, you agree to Pinjour's <Link to="/terms" className="gray">Terms of Use</Link> and confirm that you've read Pinjour's <Link to="/privacy" className="gray">Privacy Policy</Link>.
           </p>*/}
           <p className="helper-text helper-text-small helper-text-full">
-            By continuing, you agree to Learn Django & React's <Link to="/terms" className="gray">Terms of Use</Link> and <Link to="/privacy" className="gray">Privacy Policy</Link>.
+            By continuing, you agree to Cyantype's <Link to="/terms" className="gray">Terms of Use</Link> and <Link to="/privacy" className="gray">Privacy Policy</Link>.
           </p>
           <p className="helper-text helper-text-full">
             Already have an account? <Link to={`/login`}>Log in</Link>

@@ -156,7 +156,7 @@ const Pricing = () => {
               <p>No. The code you cloned is yours forever. Cancelling stops your access to future updates, the private repo, and the Discord &mdash; but anything you already deployed keeps running.</p>
 
               <h3>Will you refund me if I change my mind?</h3>
-              <p>No. <Link to="/refund-policy">Full policy here</Link>. Email <a href="mailto:jesse@learndjangoreact.com">jesse@learndjangoreact.com</a> with questions <em>before</em> you buy.</p>
+              <p>No. <Link to="/refund-policy">Full policy here</Link>. Email <a href="mailto:jesse@cyantype.press">jesse@cyantype.press</a> with questions <em>before</em> you buy.</p>
             </div>
           </div>
         </div>

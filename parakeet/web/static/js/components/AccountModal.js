@@ -96,7 +96,7 @@ export default class AccountModal extends React.Component {
         contentLabel=""
       >
         <div className="modal-header modal-header-small">
-          <span className="modal-title modal-title-full">Learn Django & React</span>
+          <span className="modal-title modal-title-full">Cyantype</span>
         </div>
         <div className="modal-body">
           <div className="modal-upgrade">
@@ -104,7 +104,7 @@ export default class AccountModal extends React.Component {
               <>
                 <ul>
                   <li style={{textAlign:'center'}}>
-                    Thanks for using Learn Django & React!
+                    Thanks for using Cyantype!
                     <br />
                     Your plan renews on <Moment unix format="LL" style={{whiteSpace:'nowrap'}}>{this.state.subscription.current_period_end}</Moment>.
                   </li>
@@ -117,7 +117,7 @@ export default class AccountModal extends React.Component {
                     <span className="badge-status badge-canceled">Canceled</span>
                   </li>
                   <li style={{textAlign:'center'}}>
-                    Thanks for using Learn Django & React!
+                    Thanks for using Cyantype!
                     <br />
                     Your plan will be canceled on <Moment unix format="LL" style={{whiteSpace:'nowrap'}}>{this.state.subscription.cancel_at}</Moment>.
                   </li>

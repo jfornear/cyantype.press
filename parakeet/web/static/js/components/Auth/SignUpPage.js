@@ -27,9 +27,9 @@ export default class SignupPage extends React.Component {
     return (
       <>
         <Helmet>
-          <title>Sign Up • Learn Django & React</title>
-          <meta property="og:title" content="Sign Up • Learn Django & React" />
-          <meta property="og:url" content="https://learndjangoreact.com/join" />
+          <title>Sign Up • Cyantype</title>
+          <meta property="og:title" content="Sign Up • Cyantype" />
+          <meta property="og:url" content="https://cyantype.press/join" />
         </Helmet>
         <HeaderLoggedOut hideMenu={true} transparent={true} />
         <div className="cover">

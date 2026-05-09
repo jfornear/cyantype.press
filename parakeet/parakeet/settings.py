@@ -26,15 +26,15 @@ IS_PRODUCTION = os.environ.get("IS_PRODUCTION", False)
 # SECURITY WARNING: don't run with debug turned on in production!
 if IS_PRODUCTION:
     DEBUG = False
-    SITE_ID = 1 # learndjangoreact.com
+    SITE_ID = 1 # cyantype.press
     # SECURITY WARNING: keep the secret key used in production secret!
     SECRET_KEY = os.environ.get("SECRET_KEY", False)
     SECURE_SSL_REDIRECT = True
     SESSION_COOKIE_AGE = 31557600
-    SESSION_COOKIE_DOMAIN = ".learndjangoreact.com"
-    CSRF_COOKIE_DOMAIN = ".learndjangoreact.com"
+    SESSION_COOKIE_DOMAIN = ".cyantype.press"
+    CSRF_COOKIE_DOMAIN = ".cyantype.press"
     CORS_ALLOWED_ORIGINS = ["https://learndjango.com"]
-    CSRF_TRUSTED_ORIGINS = ['https://*learndjangoreact.com']
+    CSRF_TRUSTED_ORIGINS = ['https://*cyantype.press']
     ACCOUNT_DEFAULT_HTTP_PROTOCOL='https'
     CORS_ALLOW_CREDENTIALS = True
     CELERY_BROKER_URL = os.environ.get("REDIS_URL", False)
@@ -104,9 +104,9 @@ ALLOWED_HOSTS = [
     '127.0.0.1',
     'localhost',
     '.ngrok.io',
-    'learndjangoreact.com',
-    '.learndjangoreact.com',
-    'learndjangoreact.herokuapp.com',
+    'cyantype.press',
+    '.cyantype.press',
+    'cyantype.herokuapp.com',
 ]
 
 
@@ -251,7 +251,7 @@ EMAIL_HOST = 'smtp.sendgrid.net'
 EMAIL_HOST_USER = 'apikey'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
-DEFAULT_FROM_EMAIL = 'Learn Django & React <message@learndjangoreact.com>'
+DEFAULT_FROM_EMAIL = 'Cyantype <message@cyantype.press>'
 
 TEMPLATES = [
     {
@@ -278,9 +278,9 @@ WSGI_APPLICATION = 'parakeet.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'learndjangoreact',
-        'USER': 'learndjangoreact',
-        'PASSWORD': 'learndjangoreact',
+        'NAME': 'cyantype',
+        'USER': 'cyantype',
+        'PASSWORD': 'cyantype',
         'HOST': 'localhost',
         'PORT': '5432',
     }
@@ -292,7 +292,7 @@ DATABASES['default'].update(db_from_env)
 CACHES = {
     'default': {
         'BACKEND': 'django.core.cache.backends.db.DatabaseCache',
-        'LOCATION': 'learndjangoreact_cache_table',
+        'LOCATION': 'cyantype_cache_table',
     }
 }
 
@@ -348,7 +348,7 @@ STATICFILES_FINDERS = (
     'django.contrib.staticfiles.finders.FileSystemFinder',
 )
 
-AWS_STORAGE_BUCKET_NAME = "learndjangoreact"
+AWS_STORAGE_BUCKET_NAME = "cyantype"
 AWS_CLOUDFRONT_DOMAIN = "d1y53h0rs2bp6k.cloudfront.net"
 AWS_QUERYSTRING_AUTH = False
 AWS_AUTO_CREATE_BUCKET = True
