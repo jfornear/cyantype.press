@@ -1,72 +1,150 @@
-import React, { useState, lazy, Suspense } from 'react';
+import React from 'react';
 import { Link } from "react-router-dom";
-import { store } from '../store';
-
 import HeaderLoggedOut from './HeaderLoggedOut';
-// import EthicalAd from './EthicalAd';
-// import Footer from './Footer';
+import Footer from './Footer';
 
-// const EthicalAd = lazy(() => import('./EthicalAd'));
-// const UpgradeModalLoggedOut = lazy(() => import('./UpgradeModalLoggedOut'));
+const CheckIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" style={{flexShrink: 0, marginTop: '2px'}}>
+    <circle cx="10" cy="10" r="10" fill="#0065FF" />
+    <path d="M6 10l3 3 5-5" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
 
-
-
-const renderLoader = () => '';
+const XIcon = () => (
+  <span style={{color: '#ccc', fontSize: '18px', lineHeight: 1}}>✕</span>
+);
 
 const HomeLoggedOut = () => {
-
-  // const [showUpgradeModal, setShowUpgradeModal] = useState(false);
-  //
-  // const handleOpenUpgradeModal = (event) => {
-  //   event.preventDefault();
-  //   setShowUpgradeModal(true);
-  // }
-  //
-  // const handleCloseUpgradeModal = (event) => {
-  //   event.preventDefault();
-  //   setShowUpgradeModal(false);
-  // }
-
   return (
     <>
       <HeaderLoggedOut transparent={true} />
-      <div className="cover">
+
+      {/* Hero */}
+      <div className="cover cover-product">
         <div className="container">
-          <div className="cover-icon">
-            <svg width="128px" height="128px" viewBox="0 0 128 128">
-              <g stroke="none" strokeWidth="1" fill="none" fillRule="evenodd">
-                <g>
-                  <path d="M44.2270197,-1.78682453e-15 L83.7729803,1.78682453e-15 C99.1516786,-1.03819651e-15 104.728366,1.60124179 110.350588,4.60803914 C115.972811,7.61483649 120.385164,12.0271894 123.391961,17.6494116 C126.398758,23.2716338 128,28.8483214 128,44.2270197 L128,83.7729803 C128,99.1516786 126.398758,104.728366 123.391961,110.350588 C120.385164,115.972811 115.972811,120.385164 110.350588,123.391961 C104.728366,126.398758 99.1516786,128 83.7729803,128 L44.2270197,128 C28.8483214,128 23.2716338,126.398758 17.6494116,123.391961 C12.0271894,120.385164 7.61483649,115.972811 4.60803914,110.350588 C1.60124179,104.728366 6.92131006e-16,99.1516786 -1.19121635e-15,83.7729803 L1.19121635e-15,44.2270197 C-6.92131006e-16,28.8483214 1.60124179,23.2716338 4.60803914,17.6494116 C7.61483649,12.0271894 12.0271894,7.61483649 17.6494116,4.60803914 C23.2716338,1.60124179 28.8483214,1.03819651e-15 44.2270197,-1.78682453e-15 Z" fill="#0065FF" ></path>
-                  <path d="M49.0287903,48.7337932 L33.7736601,64.0063191 L49.0287903,79.278845 C51.1458718,81.3874857 51.1458718,84.8123599 49.0287903,86.9208455 C46.9225513,89.0263848 43.5125756,89.0263848 41.4063367,86.9208455 L22.3296792,67.8193333 C20.2234403,65.7137939 20.2234403,62.2997747 22.3296792,60.1881876 L41.4063367,41.0897768 C43.5125756,38.9702812 46.9225513,38.9702812 49.0287903,41.0897768 C51.1458718,43.2013638 51.1458718,46.626238 49.0287903,48.7348787 L49.0287903,48.7337932 Z M105.922644,60.1260046 L86.9079441,41.0896217 C84.8017051,38.9701261 81.4025719,38.9701261 79.2940096,41.0896217 C77.1877706,43.1872525 77.1877706,46.6012717 79.2940096,48.7013836 L94.5062343,63.9309551 L79.2940096,79.1605266 C77.1877706,81.2691674 77.1877706,84.6721767 79.2940096,86.7831434 C81.4002485,88.8886827 84.7993817,88.8886827 86.9079441,86.7831434 L105.922644,67.7328042 C108.025785,65.6381198 108.025785,62.2265817 105.922644,60.1264698 L105.922644,60.1260046 Z M68.4028428,39.8413089 C65.4484083,39.3227861 62.6426712,41.293275 62.124863,44.2511872 L55.5298165,81.6540509 C55.0118843,84.6118545 56.9801288,87.4207909 59.9346719,87.9391896 C62.8782639,88.4686138 65.6838461,86.4981249 66.2126517,83.5403213 L72.7991791,46.1266027 C73.3140753,43.1790338 71.3464504,40.3708726 68.4028428,39.841464 L68.4028428,39.8413089 Z" fill="#FFF" fillRule="nonzero"></path>
-                </g>
-              </g>
-            </svg>
+          <h1>Your newsletter.<br />Your rules.</h1>
+          <p className="cover-text">
+            Cyantype is a self-hosted paid newsletter platform. Own your platform,
+            keep 100% of your revenue, and never hand your subscribers to anyone else.
+          </p>
+          <div style={{display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap', marginTop: '32px'}}>
+            <Link className="cover-button" to="/pricing">Get Cyantype — $99/year</Link>
+            <Link className="cover-button-outline" to="/features">See how it works</Link>
           </div>
-          <h1>Learn Django & React</h1>
-          <p className="cover-text">Build something new with Django, React, Stripe, and SendGrid.</p>
-          {/*<p className="cover-text">Build something new with Django, React, Stripe, and SendGrid. Deploy on Heroku and AWS and earn recurring revenue!</p>*/}
-          <Link className="cover-button" to="/tutorial">Get started</Link>
-          {/*<a className="cover-button" onClick={handleOpenUpgradeModal} role="button" nohref="true">
-            Get started
-          </a>*/}
         </div>
       </div>
 
-      {/*<Suspense fallback={renderLoader()}>
-        <EthicalAd />
-      </Suspense>*/}
+      {/* Pain points */}
+      <div className="section section-alt">
+        <div className="container">
+          <h2 className="section-heading">You built the audience. Why share the revenue?</h2>
+          <div className="feature-grid feature-grid-3">
+            <div className="feature-card">
+              <div className="feature-card-icon">💸</div>
+              <h3>Substack takes 10%</h3>
+              <p>On $5,000/month that's $500 gone every month, forever. Cyantype takes nothing — just Stripe's standard processing fee.</p>
+            </div>
+            <div className="feature-card">
+              <div className="feature-card-icon">🔒</div>
+              <h3>Platform lock-in is real</h3>
+              <p>Your subscriber list lives on their servers. When they change the rules, you find out after. Your readers aren't yours.</p>
+            </div>
+            <div className="feature-card">
+              <div className="feature-card-icon">🏗️</div>
+              <h3>WordPress is a project</h3>
+              <p>Plugins, hosting, security patches, WooCommerce. You wanted to write, not manage infrastructure.</p>
+            </div>
+          </div>
+        </div>
+      </div>
 
-      {/*<EthicalAd />*/}
-      {/*<Footer />
-      {/*<Suspense fallback={renderLoader()}>
-        <UpgradeModalLoggedOut
-          showUpgradeModal={showUpgradeModal}
-          closeUpgradeModal={handleCloseUpgradeModal}
-          openUpgradeModal={handleOpenUpgradeModal}
-        />
-      </Suspense>*/}
+      {/* Features */}
+      <div className="section">
+        <div className="container">
+          <h2 className="section-heading">Everything you need. Nothing you don't.</h2>
+          <div className="feature-rows">
+            {[
+              ["Rich-text editor", "Lexical-powered editor with images, code blocks, and a paywall divider. Write in the browser, publish in one click."],
+              ["Paid subscriptions", "Stripe checkout built in. Monthly or annual plans, free trials, gift subscriptions, and coupon codes."],
+              ["Email broadcasts", "SendGrid sends your posts to subscribers automatically when you publish. Full-fidelity HTML, not plain text."],
+              ["Comments & moderation", "Threaded comments with an approve/reject queue. Readers engage, you stay in control."],
+              ["Custom branding", "Your domain, your logo, your colors. No Cyantype branding anywhere on the reader-facing site."],
+              ["Analytics dashboard", "Subscriber growth, top posts by views, and free-to-paid conversion rate — all in one place."],
+              ["Subscriber list you own", "Export and import CSV. Filter by status. Your data stays with you."],
+              ["One-command deploy", "Procfile and runtime.txt included. Deploy to Heroku in minutes, or bring your own host."],
+            ].map(([title, desc]) => (
+              <div key={title} className="feature-row">
+                <CheckIcon />
+                <div>
+                  <strong>{title}</strong>
+                  <p style={{margin: '4px 0 0', color: '#617180'}}>{desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div style={{textAlign: 'center', marginTop: '40px'}}>
+            <Link to="/features" style={{color: '#0065FF', fontWeight: 500, textDecoration: 'none'}}>
+              See the full feature tour →
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      {/* Comparison */}
+      <div className="section section-alt">
+        <div className="container">
+          <h2 className="section-heading">How it compares</h2>
+          <div style={{overflowX: 'auto'}}>
+            <table className="comparison-table">
+              <thead>
+                <tr>
+                  <th style={{textAlign: 'left', paddingRight: '24px'}}></th>
+                  <th style={{color: '#0065FF', fontWeight: 700}}>Cyantype</th>
+                  <th>Substack</th>
+                  <th>WordPress</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["Platform cut", "0%", "10%", "0% + plugin costs"],
+                  ["Own your subscriber data", <CheckIcon />, "Limited", <CheckIcon />],
+                  ["Self-hosted", <CheckIcon />, <XIcon />, <CheckIcon />],
+                  ["Open source", <CheckIcon />, <XIcon />, <CheckIcon />],
+                  ["Built-in payments", <CheckIcon />, <CheckIcon />, "Plugin required"],
+                  ["Email broadcasts", <CheckIcon />, <CheckIcon />, "Plugin required"],
+                  ["One-command deploy", <CheckIcon />, "N/A", <XIcon />],
+                  ["Price", "$99/year", "Free + 10%", "Hosting + plugins"],
+                ].map(([label, cyantype, substack, wp]) => (
+                  <tr key={label}>
+                    <td style={{textAlign: 'left', paddingRight: '24px', color: '#404447'}}>{label}</td>
+                    <td style={{fontWeight: 600, color: '#0065FF'}}>{cyantype}</td>
+                    <td style={{color: '#617180'}}>{substack}</td>
+                    <td style={{color: '#617180'}}>{wp}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      {/* Pricing CTA */}
+      <div className="section section-cta-block">
+        <div className="container" style={{textAlign: 'center'}}>
+          <h2>Ready to own your newsletter?</h2>
+          <p style={{color: '#617180', fontSize: '18px', maxWidth: '540px', margin: '16px auto 32px'}}>
+            $99/year gets you the full source code, one-command Heroku deploy, a private GitHub invite, and lifetime updates.
+          </p>
+          <Link className="cover-button" to="/pricing">Get started for $99/year</Link>
+          <p style={{marginTop: '20px', color: '#9FA6AB', fontSize: '14px'}}>
+            Or <Link to="/docs" style={{color: '#0065FF'}}>read the docs first</Link> — everything is open and documented.
+          </p>
+        </div>
+      </div>
+
+      <Footer />
     </>
-  )
-}
+  );
+};
 
 export default HomeLoggedOut;

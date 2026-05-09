@@ -1,8 +1,6 @@
-import React, { lazy, Suspense } from 'react';
+import React from 'react';
 import { Link } from "react-router-dom";
-import { Desktop, Tablet, Mobile, Default } from "./Utilities/Breakpoints";
-
-const renderLoader = () => '';
+import { Default, Mobile } from "./Utilities/Breakpoints";
 
 const Footer = ({ centered }) => {
   return (
@@ -11,15 +9,22 @@ const Footer = ({ centered }) => {
         <div className="footer">
           <div className="container">
             <div className="footer-left">
-              <Link className="footer-link" to="/">&copy; 2026 Learn Django & React</Link>
+              <Link className="footer-link" to="/">&copy; 2026 Cyantype</Link>
               <Link className="footer-link" to="/pricing">Pricing</Link>
+              <Link className="footer-link" to="/docs">Docs</Link>
               <Link className="footer-link" to="/privacy">Privacy</Link>
               <Link className="footer-link" to="/terms">Terms</Link>
               <Link className="footer-link" to="/refund-policy">Refunds</Link>
-              <a className="footer-link" href="https://buymeacoffee.com/learndjango" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
             </div>
             <div className="footer-right">
-              <a href="https://twitter.com/jfornear" target="_blank"></a>
+              <a
+                className="footer-link"
+                href="https://github.com/jfornear/cyantype.press"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
             </div>
           </div>
         </div>
@@ -28,18 +33,18 @@ const Footer = ({ centered }) => {
         <div className="footer">
           <div className="container">
             <div className={centered ? "footer-centered" : "footer-left"}>
-              <Link className="footer-link" to="/">&copy; 2026 Learn Django & React</Link>
+              <Link className="footer-link" to="/">&copy; 2026 Cyantype</Link>
               <Link className="footer-link" to="/pricing">Pricing</Link>
+              <Link className="footer-link" to="/docs">Docs</Link>
               <Link className="footer-link" to="/privacy">Privacy</Link>
               <Link className="footer-link" to="/terms">Terms</Link>
               <Link className="footer-link" to="/refund-policy">Refunds</Link>
-              <a className="footer-link" href="https://buymeacoffee.com/learndjango" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
             </div>
           </div>
         </div>
       </Mobile>
     </>
-  )
+  );
 };
 
 export default Footer;

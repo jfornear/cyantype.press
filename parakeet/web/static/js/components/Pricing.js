@@ -12,7 +12,7 @@ const UpgradeModal = lazy(() => import('./UpgradeModal'));
 const renderLoader = () => '';
 
 const features = [
-  'Full source for Dispatch — a self-hosted paid newsletter platform you actually own',
+  'Full source for Cyantype — a self-hosted paid newsletter platform you actually own',
   'Rich-text editor (Lexical) with code blocks, image insertion, paywall divider, and draft/publish workflow',
   'Scheduled auto-publish — set a future date and it goes live automatically',
   'Email preview — render the broadcast email before sending, no SendGrid call',
@@ -56,26 +56,26 @@ const Pricing = () => {
     <>
       {loggedIn ? <HeaderLoggedIn /> : <HeaderLoggedOut />}
       <Helmet>
-        <title>Pricing • Learn Django & React</title>
-        <meta property="og:title" content="Pricing • Learn Django & React" />
-        <meta name="description" content="One annual plan, $99/year. Source code for a self-hosted newsletter and paid-subscription site built with Django, React, and Stripe." />
-        <meta property="og:description" content="One annual plan, $99/year. Source code for a self-hosted newsletter and paid-subscription site." />
-        <meta property="og:url" content="https://learndjangoreact.com/pricing" />
-        <link rel="canonical" href="https://learndjangoreact.com/pricing" />
+        <title>Pricing • Cyantype</title>
+        <meta property="og:title" content="Pricing • Cyantype" />
+        <meta name="description" content="One annual plan, $99/year. Full source code for Cyantype — a self-hosted paid newsletter platform built with Django, React, and Stripe." />
+        <meta property="og:description" content="One annual plan, $99/year. Own your newsletter platform. Keep 100% of revenue." />
+        <meta property="og:url" content="https://cyantype.press/pricing" />
+        <link rel="canonical" href="https://cyantype.press/pricing" />
         <script type="application/ld+json">
           {JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Product',
-            name: 'Learn Django & React — Annual',
-            description: 'Source code, private GitHub repo, and Discord access for building a self-hosted newsletter and paid-subscription site with Django, React, Stripe, and SendGrid.',
-            brand: { '@type': 'Brand', name: 'Learn Django & React' },
-            url: 'https://learndjangoreact.com/pricing',
+            name: 'Cyantype — Annual',
+            description: 'Full source code, private GitHub repo, and Discord access for Cyantype — a self-hosted paid newsletter platform built with Django, React, Stripe, and SendGrid.',
+            brand: { '@type': 'Brand', name: 'Cyantype' },
+            url: 'https://cyantype.press/pricing',
             offers: {
               '@type': 'Offer',
               price: '99.00',
               priceCurrency: 'USD',
               availability: 'https://schema.org/InStock',
-              url: 'https://learndjangoreact.com/pricing',
+              url: 'https://cyantype.press/pricing',
               priceValidUntil: '2027-12-31',
             },
           })}
@@ -88,7 +88,7 @@ const Pricing = () => {
             <div className="article">
               <h1 className="title">One plan. Own your newsletter.</h1>
               <p className="subtitle">
-                Build a self-hosted newsletter and paid-subscription site with
+                Cyantype is a self-hosted paid newsletter platform built with
                 Django, React, Stripe, and SendGrid. Keep 100% of your
                 subscriber revenue minus Stripe fees, host it anywhere, and
                 never worry about a platform changing the deal on you.
