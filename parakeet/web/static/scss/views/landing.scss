@@ -147,7 +147,6 @@
   .cover {
     .cover-icon {
       margin-top: -48px;
-      // transform: scale(.999);
     }
     .cover-form {
       margin-top: -96px;
@@ -157,11 +156,266 @@
       line-height: 32px;
       margin-bottom: 16px;
     }
-    .cover-text {
-    }
     .cover-button {
       height: 40px;
       padding: 12px 19px;
     }
+  }
+}
+
+// Product landing page — hero variant that doesn't fill full viewport
+.cover.cover-product {
+  height: auto;
+  min-height: 0;
+  padding-top: 120px;
+  padding-bottom: 80px;
+
+  h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin-bottom: 24px;
+  }
+
+  .cover-text {
+    font-size: 18px;
+    margin-bottom: 0;
+  }
+
+  @include max-width(768px) {
+    padding-top: 96px;
+    padding-bottom: 56px;
+
+    h1 {
+      font-size: 36px;
+    }
+  }
+
+  @include max-width(480px) {
+    padding-top: 80px;
+    padding-bottom: 48px;
+
+    h1 {
+      font-size: 28px;
+    }
+  }
+}
+
+// Outline secondary button for use on dark (cover) backgrounds
+.cover-button-outline {
+  height: 39px;
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1;
+  border-radius: 20px;
+  text-align: center;
+  padding: 12px 19px;
+  margin-left: 4px;
+  margin-right: 4px;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #fff;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.8);
+    color: #fff;
+  }
+}
+
+// Content sections
+.section {
+  padding: 80px 0;
+
+  @include max-width(768px) {
+    padding: 56px 0;
+  }
+}
+
+.section-alt {
+  background-color: #f8f9fb;
+}
+
+.section-heading {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: 48px;
+  color: $black;
+
+  @include max-width(768px) {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+}
+
+// 3-column feature card grid
+.feature-grid {
+  display: grid;
+  gap: 24px;
+
+  &.feature-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+
+    @include max-width(900px) {
+      grid-template-columns: 1fr;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+  }
+}
+
+.feature-card {
+  background: #fff;
+  border: 1px solid #e8eaed;
+  border-radius: 12px;
+  padding: 28px;
+
+  .feature-card-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+    line-height: 1;
+  }
+
+  h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+    color: $black;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #617180;
+    margin: 0;
+  }
+}
+
+// Vertical feature list with check icons
+.feature-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.feature-row {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+
+  strong {
+    font-size: 15px;
+    font-weight: 600;
+    color: $black;
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #617180;
+  }
+}
+
+// Comparison table
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+
+  th {
+    padding: 10px 20px 10px 0;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 2px solid #e8eaed;
+    color: $black;
+  }
+
+  td {
+    padding: 12px 20px 12px 0;
+    text-align: center;
+    border-bottom: 1px solid #f0f2f5;
+    vertical-align: middle;
+    color: #617180;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  @include max-width(600px) {
+    font-size: 13px;
+
+    th, td {
+      padding: 10px 8px 10px 0;
+    }
+  }
+}
+
+// Bottom CTA block
+.section-cta-block {
+  background-color: $blue-2;
+  @include item-unicolor($blue-1);
+  padding: 80px 0;
+  text-align: center;
+
+  h2 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #fff;
+    margin-bottom: 12px;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 17px;
+    max-width: 540px;
+    margin: 0 auto 32px;
+    line-height: 1.6;
+  }
+
+  a {
+    color: #fff;
+  }
+
+  @include max-width(768px) {
+    padding: 56px 0;
+
+    h2 {
+      font-size: 24px;
+    }
+  }
+}
+
+// Nav "Get started" button style
+.menu-link-button {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 20px;
+  background-color: #fff;
+  color: $blue-1 !important;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+  margin-left: 8px;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: $blue-1 !important;
   }
 }
