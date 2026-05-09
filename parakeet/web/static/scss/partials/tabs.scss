@@ -1,0 +1,48 @@
+.tabs {
+  text-align: center;
+}
+
+.tab-list {
+  width: 100%;
+  position: relative;
+  margin-top: -10px;
+  margin-bottom: 22px;
+  padding-left: 2px;
+  padding-right: 2px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  background-color: lighten($light-gray-5, 6%);
+  display: inline-block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 17px;
+}
+
+.tab-list-item {
+  display: inline-block;
+  list-style: none;
+  min-width: 50%;
+  //font-size: $font-size-tabs;
+  font-size: 12px;
+  line-height: 23px;
+  padding: 3px 8px;
+  // min-width: 76px;
+  box-sizing: border-box;
+  color: $gray-1;
+  //border-bottom: 1px solid transparent;
+  cursor: pointer;
+  border-radius: 15px;
+  background-color: lighten($light-gray-5, 6%);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+  &:hover {
+    color: $link-color;
+  }
+}
+
+.tab-list-active {
+  color: $link-color;
+  //border-bottom: 1px solid $black;
+  background-color: white;
+}

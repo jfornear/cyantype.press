@@ -1,0 +1,332 @@
+a[role="button"] {
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-block;
+  box-sizing: border-box;
+  height: 39px;
+  background: transparent;
+  text-decoration: none;
+  border: 0;
+  padding: 0;
+  border-radius: 19.5px;
+  box-shadow: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: 'Graphik', sans-serif;
+  //font-weight: 800;
+  line-height: 1;
+  line-height: 20px;
+  padding: 8px 18px 9px;
+  position: relative;
+  text-align: center;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: rgba(0,0,0,0);
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  -webkit-app-region: no-drag;
+  box-sizing: border-box;
+  overflow: hidden;
+  transition: background-color 0.5s cubic-bezier(0.05,0,0,1);
+  //-webkit-font-smoothing: antialiased;
+  &:focus {
+    outline: 0;
+    //box-shadow: 0 0 0 2px #fff, 0 0 0 4px rgba(24, 162, 255, .4);
+  }
+}
+
+.btn-share {
+  //font-weight: normal;
+  border-radius: 0;
+  height: auto;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  padding-left: 24px;
+  line-height: 17px;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: left;
+  color: $black;
+  @media (hover) {
+    &:hover {
+      background: $light-gray-5;
+      color: $black;
+    }
+  }
+  &:focus,
+  &:active {
+    background: $light-gray-5;
+    color: $black;
+  }
+}
+
+.btn-small {
+  height: 34px;
+  padding: 5px 16px 5px;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.btn-medium {
+  height: 42px;
+  padding: 7px 24px 7px;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  line-height: 1.3;
+}
+
+.btn-large {
+  height: 44px;
+  padding: 8px 32px 10px;
+  font-size: 17px;
+  line-height: 24px;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-blue {
+  background-color: $button-color-primary;
+  color: #ffffff;
+  border: 2px solid $button-color-primary;
+  &:disabled {
+    background-color: lighten($button-color-primary, 8%);
+    border-color:  lighten($button-color-primary, 8%);
+  }
+  &:focus,
+  &:active {
+    color: #ffffff;
+    background-color: $button-color-primary;
+    border-color: $button-color-primary;
+  }
+  @media (hover) {
+    &:hover {
+      color: #ffffff;
+      background-color: darken($button-color-primary, 2%);
+      border-color: darken($button-color-primary, 2%);
+    }
+    &:disabled:hover {
+      background-color: lighten($button-color-primary, 8%);
+      border-color: lighten($button-color-primary, 8%);
+    }
+  }
+}
+
+.btn-red {
+  background-color: $button-color-red;
+  color: #ffffff;
+  border: 2px solid $button-color-red;
+  &:disabled {
+    background-color: lighten($button-color-red, 8%);
+    border-color:  lighten($button-color-red, 8%);
+  }
+  &:focus,
+  &:active {
+    color: #ffffff;
+    background-color: $button-color-red;
+    border-color: $button-color-red;
+  }
+  @media (hover) {
+    &:hover {
+      color: #ffffff;
+      background-color: darken($button-color-red, 4%);
+      border-color: darken($button-color-red, 4%);
+    }
+    &:disabled:hover {
+      background-color: lighten($button-color-red, 8%);
+      border-color: lighten($button-color-red, 8%);
+    }
+  }
+}
+
+.btn-stroke {
+  background-color: #fff;
+  color: $blue-1;
+  border: 2px solid $light-gray-2;
+  &:disabled {
+    background-color: transparent;
+  }
+  @media (hover) {
+    &:hover {
+      background-color: $light-gray-2;
+      border-color: $light-gray-2;
+      color: $blue-1;
+    }
+    &:disabled:hover {
+      background-color: transparent;
+    }
+  }
+}
+
+@keyframes like {
+  0% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.btn-text-blue {
+  font-weight: 500;
+  background: none;
+  color: $button-color-primary;
+  @media (hover) {
+    &:hover,
+    &:focus {
+      color: lighten($button-color-primary, 8%);
+    }
+  }
+}
+
+.btn-loading {
+  //font-size: 10px;
+  margin: 0 auto;
+  text-indent: -9999em;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  background: -moz-linear-gradient(left, #ffffff 10%, rgba(255, 255, 255, 0) 42%);
+  background: -webkit-linear-gradient(left, #ffffff 10%, rgba(255, 255, 255, 0) 42%);
+  background: -o-linear-gradient(left, #ffffff 10%, rgba(255, 255, 255, 0) 42%);
+  background: -ms-linear-gradient(left, #ffffff 10%, rgba(255, 255, 255, 0) 42%);
+  background: linear-gradient(to right, #ffffff 10%, rgba(255, 255, 255, 0) 42%);
+  position: relative;
+  -webkit-animation: btn-loading .8s infinite linear;
+  animation: btn-loading .8s infinite linear;
+  -webkit-transform: translateZ(0);
+  -ms-transform: translateZ(0);
+  transform: translateZ(0);
+}
+
+.btn-loading:before {
+  width: 50%;
+  height: 50%;
+  background: #ffffff;
+  border-radius: 100% 0 0 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: '';
+}
+
+.btn-loading:after {
+  // background: #0dc5c1;
+  width: 75%;
+  height: 75%;
+  border-radius: 50%;
+  content: '';
+  margin: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+}
+
+.btn-blue .btn-loading:after {
+  background: $button-color-primary;
+}
+
+.btn-blue:focus .btn-loading:after {
+  background: $button-color-primary;
+}
+
+@media (hover) {
+  .btn-blue:hover .btn-loading:after {
+    background: darken($button-color-primary, 4%);
+  }
+}
+
+
+.btn-red .btn-loading:after {
+  background: $button-color-red;
+}
+
+.btn-red:focus .btn-loading:after {
+  background: $button-color-red;
+}
+
+@media (hover) {
+  .btn-red:hover .btn-loading:after {
+    background: darken($button-color-red, 4%);
+  }
+}
+
+.btn[disabled] {
+  -webkit-appearance: none;
+  background-color: $button-color-primary;
+  border-color: $button-color-primary;
+  opacity: .8;
+  &.btn-blue {
+    &:focus {
+      background-color: $button-color-primary;
+      border-color: $button-color-primary;
+    }
+    @media (hover) {
+      &:hover {
+        background-color: $button-color-primary;
+        border-color: $button-color-primary;
+      }
+    }
+  }
+}
+
+.btn-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 10px;
+  line-height: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: #fff;
+  //background-color: lighten($gray-1, 35%);
+  border-radius: 7px;
+  svg {
+    margin: 0px -2px -2px -2px;
+  }
+  @media (hover) {
+    &:hover {
+      color: #fff;
+      background-color: lighten($gray-1, 36%);
+    }
+  }
+}
+
+@-webkit-keyframes btn-loading {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+@keyframes btn-loading {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .btn {
+    font-size: 16px;
+    line-height: 1;
+  }
+
+}

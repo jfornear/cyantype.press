@@ -1,0 +1,70 @@
+.ea-container {
+  position: fixed;
+  z-index: 10;
+  bottom: 20px;
+  right: 20px;
+  background: #F6F8FB;
+  box-shadow: 1px 2px rgba(0,0,0,.05);
+  border-radius: 7px;
+  text-align: center;
+  .ea-close {
+    position: absolute;
+    top: 6px;
+    right: 5px;
+    z-index: 11;
+    display: block;
+    box-sizing: border-box;
+    width: 24px;
+    height: 24px;
+    padding: 3px 4px 4px;
+    border-radius: 12px;
+    .svg-fill {
+      fill: #abbdd9;
+    }
+    &:hover {
+      cursor: pointer;
+      //background: #FFFFFF;
+      .svg-fill {
+        fill: darken(#abbdd9, 5%);
+      }
+    }
+  }
+  [data-ea-publisher].loaded .ea-content,
+  [data-ea-type].loaded .ea-content {
+    background-color: #F6F8FB;
+  }
+  [data-ea-type="image"].loaded .ea-content>.ea-text,
+  [data-ea-publisher]:not([data-ea-type]).loaded .ea-content>.ea-text,
+  .ea-type-image .ea-content>.ea-text {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  b, strong {
+    font-weight: 600;
+  }
+  [data-ea-publisher].loaded,
+  [data-ea-type].loaded {
+    font-family: 'Graphik';
+  }
+  [data-ea-publisher].loaded .ea-content a:link,
+  [data-ea-type].loaded .ea-content a:link {
+    //color: $black;
+  }
+  [data-ea-publisher].loaded .ea-content a strong,
+  [data-ea-publisher].loaded .ea-content a b,
+  [data-ea-type].loaded .ea-content a strong,
+  [data-ea-type].loaded .ea-content a b {
+    color: $link-color;
+  }
+  [data-ea-publisher].loaded .ea-callout a:link,
+  [data-ea-type].loaded .ea-callout a:link {
+    color: $light-gray-1;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .ea-container {
+    bottom: 8px;
+    right: 8px;
+  }
+}

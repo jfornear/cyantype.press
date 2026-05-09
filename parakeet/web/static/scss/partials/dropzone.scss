@@ -1,0 +1,55 @@
+
+.dropzone-avatar {
+  width: 128px;
+  height: 128px;
+  margin: 0 auto;
+  background-color: $light-gray-2;
+  outline: none;
+  transition: border .24s ease-in-out;
+  cursor: pointer;
+  border-radius: 64px;
+  box-sizing: border-box;
+}
+
+.input-avatar {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  margin: 0 auto;
+  background-color: $light-gray-2;
+  outline: none;
+  transition: border .24s ease-in-out;
+  border-radius: 64px;
+  box-sizing: border-box;
+  .remove-photo {
+    position: absolute;
+    display: inline-block;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 18px;
+    background: rgba(21,30,36,.9);
+    border-radius: 9px;
+    svg {
+      margin: 1px;
+    }
+    &:hover {
+      cursor: pointer;
+      background: rgba(21,30,36,.8);
+    }
+  }
+  .avatar-editor {
+    width: 128px !important;
+    height: 128px !important;
+  }
+  canvas {
+    overflow: hidden;
+    border-radius: 128px;
+  }
+  img {
+    width: 256px;
+    height: 256px;
+    border-radius: 128px;
+  }
+}

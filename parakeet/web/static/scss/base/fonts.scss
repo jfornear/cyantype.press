@@ -1,0 +1,205 @@
+// @font-face {
+//   font-family: 'AktivGroteskEx-Regular';
+//   src: url('../fonts/aktiv-grotesk/AktivGroteskEx-Regular.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Regular.woff') format('woff'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Regular.ttf')  format('truetype'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Regular.svg#AktivGroteskEx-Regular') format('svg');
+//   font-weight: normal;
+//   font-style: normal;
+// }
+//
+// @font-face {
+//   font-family: 'AktivGroteskEx-Medium';
+//   src: url('../fonts/aktiv-grotesk/AktivGroteskEx-Medium.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Medium.woff') format('woff'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Medium.ttf')  format('truetype'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Medium.svg#AktivGroteskEx-Medium') format('svg');
+//   font-weight: normal;
+//   font-style: normal;
+// }
+//
+// @font-face {
+//   font-family: 'AktivGroteskEx-Bold';
+//   src: url('../fonts/aktiv-grotesk/AktivGroteskEx-Bold.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Bold.woff') format('woff'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Bold.ttf')  format('truetype'),
+//        url('../fonts/aktiv-grotesk/AktivGroteskEx-Bold.svg#AktivGroteskEx-Bold') format('svg');
+//   font-weight: normal;
+//   font-style: normal;
+// }
+
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-Bold.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-Bold.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-Bold.svg#AvenirNext-Bold') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-Bold.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-Bold.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-Bold.woff2') format('woff2');
+//   font-weight: 800;
+//   font-style: normal;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-BoldItalic.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-BoldItalic.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-BoldItalic.svg#AvenirNext-BoldItalic') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-BoldItalic.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-BoldItalic.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-BoldItalic.woff2') format('woff2');
+//   font-weight: 800;
+//   font-style: italic;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-DemiBold.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-DemiBold.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-DemiBold.svg#AvenirNext-DemiBold') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-DemiBold.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-DemiBold.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-DemiBold.woff2') format('woff2');
+//   font-weight: 600;
+//   font-style: normal;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-DemiBoldItalic.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-DemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-DemiBoldItalic.svg#AvenirNext-DemiBoldItalic') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-DemiBoldItalic.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-DemiBoldItalic.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-DemiBoldItalic.woff2') format('woff2');
+//   font-weight: 600;
+//   font-style: italic;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-Heavy.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-Heavy.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-Heavy.svg#AvenirNext-Heavy') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-Heavy.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-Heavy.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-Heavy.woff2') format('woff2');
+//   font-weight: 900;
+//   font-style: normal;
+// }
+//
+// @font-face {
+//   font-family: 'AvenirNext-HeavyItalic';
+//   src: url('../fonts/avenir-next/AvenirNext-HeavyItalic.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-HeavyItalic.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-HeavyItalic.svg#AvenirNext-HeavyItalic') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-HeavyItalic.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-HeavyItalic.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-HeavyItalic.woff2') format('woff2');
+//   font-weight: 900;
+//   font-style: italic;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-Italic.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-Italic.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-Italic.svg#AvenirNext-Italic') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-Italic.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-Italic.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-Italic.woff2') format('woff2');
+//   font-weight: 400;
+//   font-style: italic;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-Medium.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-Medium.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-Medium.svg#AvenirNext-Medium') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-Medium.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-Medium.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-Medium.woff2') format('woff2');
+//   font-weight: 500;
+//   font-style: normal;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-MediumItalic.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-MediumItalic.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-MediumItalic.svg#AvenirNext-MediumItalic') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-MediumItalic.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-MediumItalic.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-MediumItalic.woff2') format('woff2');
+//   font-weight: 500;
+//   font-style: italic;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-Regular.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-Regular.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-Regular.svg#AvenirNext-Regular') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-Regular.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-Regular.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-Regular.woff2') format('woff2');
+//   font-weight: 400;
+//   font-style: normal;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-UltraLight.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-UltraLight.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-UltraLight.svg#AvenirNext-UltraLight') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-UltraLight.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-UltraLight.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-UltraLight.woff2') format('woff2');
+//   font-weight: 200;
+//   font-style: normal;
+// }
+//
+// @font-face {
+//   font-family: 'Avenir Next';
+//   src: url('../fonts/avenir-next/AvenirNext-UltraLightItalic.eot');
+//   src: url('../fonts/avenir-next/AvenirNext-UltraLightItalic.eot?#iefix') format('embedded-opentype'),
+//        url('../fonts/avenir-next/AvenirNext-UltraLightItalic.svg#AvenirNext-UltraLightItalic') format('svg'),
+//        url('../fonts/avenir-next/AvenirNext-UltraLightItalic.ttf') format('truetype'),
+//        url('../fonts/avenir-next/AvenirNext-UltraLightItalic.woff') format('woff'),
+//        url('../fonts/avenir-next/AvenirNext-UltraLightItalic.woff2') format('woff2');
+//   font-weight: 200;
+//   font-style: italic;
+// }
+
+@font-face{
+  font-family: 'Graphik';
+  font-weight: 400;
+  src: url("../fonts/graphik/Graphik-Regular-Web.woff2") format("woff2"),
+       url("../fonts/graphik/Graphik-Regular-Web.woff") format("woff");
+}
+@font-face{
+  font-family: 'Graphik';
+  font-weight: 500;
+  src: url("../fonts/graphik/Graphik-Medium-Web.woff2") format("woff2"),
+       url("../fonts/graphik/Graphik-Medium-Web.woff") format("woff");
+}
+@font-face{
+  font-family: 'Graphik';
+  font-weight: 600;
+  src: url("../fonts/graphik/Graphik-Semibold-Web.woff2") format("woff2"),
+       url("../fonts/graphik/Graphik-Semibold-Web.woff") format("woff");
+}
+@font-face{
+  font-family: 'Graphik';
+  font-weight: 700;
+  src: url("../fonts/graphik/Graphik-Semibold-Web.woff2") format("woff2"),
+  url("../fonts/graphik/Graphik-Semibold-Web.woff") format("woff");
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code&display=swap');
+
+
+// @import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro&display=swap');
+// @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap');
+// @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');

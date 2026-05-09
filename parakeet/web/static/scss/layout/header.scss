@@ -1,0 +1,350 @@
+$header-height: 82px;
+$header-margin-top: 24px;
+$header-menu-margin-left: 8px;
+
+.header {
+  height: $header-height;
+  position: fixed;
+  display: block;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background-color: $blue-2;
+  @include item-unicolor($blue-1);
+  &::before {
+    content: "";
+    position: absolute;
+    display: block;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 400%;
+    mask: $noise, radial-gradient(circle at 50% 0, transparent 5%, #000 ($grad-stop + 15%)) 0 0 / 50% 100%;
+  }
+  &.transparent {
+    background: transparent;
+    &::before {
+      display: none;
+    }
+  }
+  &.has-banner {
+    top: 38px;
+    // top: 24px;
+  }
+  .header-icon {
+    position: relative;
+    margin-top: $header-margin-top + 1px;
+    margin-right: 16px;
+    width: 32px;
+    height: 32px;
+    display: block;
+    float: left;
+    z-index: 11;
+    svg {
+      width: 32px;
+      height: 32px;
+
+    }
+  }
+  .menu-left,
+  .menu-right {
+    position: relative;
+    z-index: 11;
+    margin-top: $header-margin-top;
+    a {
+      color: white;
+      &:hover {
+        cursor: pointer;
+      }
+    }
+    .menu-link {
+      display: inline-block;
+      margin-left: $header-menu-margin-left;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 1;
+      background-color: $blue-1;
+      padding: 8px 16px;
+      border-radius: 17px;
+      text-align: center;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      &:hover {
+        background-color: lighten($blue-1, 5%);
+      }
+      &.menu-link-inverted {
+        color: $blue-1;
+        background-color: white;
+      }
+      &.menu-link-blue {
+        background-color: $blue-2;
+        &:hover {
+          background-color: lighten($blue-2, 5%);
+        }
+      }
+      &.menu-link-text {
+        text-transform: none;
+        letter-spacing: normal;
+        background: transparent;
+      }
+    }
+  }
+  .menu-left {
+    float: left;
+  }
+  .menu-right {
+    float: right;
+    .menu-link-discord,
+    .menu-link-github {
+      float: right;
+      display: inline-block;
+      width: 32px;
+      height: 32px;
+    }
+    .menu-link-discord {
+      margin-top: 6px;
+      margin-left: 10px;
+      margin-right: 8px;
+      svg {
+        transform: scale(.875);
+        fill: white;
+      }
+    }
+    .menu-link-github {
+      margin-top: 0;
+      margin-left: 16px + $header-menu-margin-left;
+      svg {
+        transform: scale(.875);
+        fill: white;
+      }
+    }
+  }
+}
+
+.header .hamburger-menu-button {
+  display: block;
+  width: 32px;
+  height: 32px;
+  padding: 4px;
+  border-radius: 16px;
+  margin-right: -8px;
+  margin-top: -4px;
+  z-index: 2;
+  @include no-select();
+}
+
+.header .hamburger-menu-lines {
+  display: block;
+  margin-top: 6px;
+  margin-left: auto;
+  margin-right: auto;
+  height: 24px;
+  width: 24px;
+  transform: scale(0.8335);
+}
+
+.header .hamburger-menu-lines .hamburger-menu-line1,
+.header .hamburger-menu-lines .hamburger-menu-line2,
+.header .hamburger-menu-lines .hamburger-menu-line3 {
+  display: block;
+  height: 3px;
+  width: 100%;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.header .hamburger-menu-lines .hamburger-menu-line1 {
+  transform-origin: 0% 0%;
+  transition: transform 0.3s ease-in-out;
+}
+
+.header .hamburger-menu-lines .hamburger-menu-line2 {
+  margin-top: 5px;
+  transition: transform 0.15s ease-in-out;
+}
+
+.header .hamburger-menu-lines .hamburger-menu-line3 {
+  margin-top: 5px;
+  transform-origin: 0% 100%;
+  transition: transform 0.3s ease-in-out;
+}
+
+.hamburger-menu-open .hamburger-menu-links {
+  transform: translateX(0);
+}
+
+.hamburger-menu-open  .hamburger-menu-line1 {
+  transform: rotate(45deg);
+}
+
+.hamburger-menu-open  .hamburger-menu-line2 {
+  transform: scaleY(0);
+}
+
+.hamburger-menu-open  .hamburger-menu-line3 {
+  transform: rotate(-45deg);
+}
+
+.header {
+  .hamburger-menu {
+    visibility: hidden;
+    position: fixed;
+    z-index: 13;
+    top: 72px;
+    right: 0;
+    left: 0;
+    width: auto;
+    padding: 8px 16px;
+    height: 100%;
+    //background: #fff;
+    .hamburger-menu-link {
+      font-size: 18px;
+      line-height: 24px;
+      text-align: left;
+      display: block;
+      margin-bottom: 4px;
+      padding: 16px 4px;
+      height: 4vh;
+      width: auto;
+      font-weight: 500;
+      opacity: 0;
+      transition: opacity 0.15s linear;
+      @include no-select();
+      &:nth-child(1) {
+        -webkit-transition-delay: .075s;
+        transition-delay: .075s;
+      }
+      &:nth-child(2) {
+        -webkit-transition-delay: .15s;
+        transition-delay: .15s;
+      }
+      &:nth-child(3) {
+        -webkit-transition-delay: .225s;
+        transition-delay: .225s;
+      }
+      &:nth-child(4) {
+        -webkit-transition-delay: .3s;
+        transition-delay: .3s;
+      }
+      &:nth-child(5) {
+        -webkit-transition-delay: .375s;
+        transition-delay: .375s;
+      }
+      &:nth-child(6) {
+        -webkit-transition-delay: .525s;
+        transition-delay: .525s;
+      }
+      &:nth-child(7) {
+        -webkit-transition-delay: .45s;
+        transition-delay: .45s;
+      }
+    }
+    .hamburger-menu-discord,
+    .hamburger-menu-github {
+      svg {
+        float: left;
+        display: inline-block;
+        width: 32px;
+        height: 32px;
+      }
+    }
+    .hamburger-menu-discord {
+      svg {
+        margin-top: -4px;
+        margin-right: 24px;
+        transform: scale(.875);
+        fill: white;
+      }
+    }
+    .hamburger-menu-github {
+      svg {
+        margin-top: -4px;
+        margin-right: 24px;
+        transform: scale(.875);
+        fill: white;
+      }
+    }
+  }
+}
+
+.hamburger-menu-open {
+  .header {
+    height: 100vh;
+    transition: height 0.3s ease-in-out;
+    .hamburger-menu {
+      visibility: visible;
+      .hamburger-menu-link {
+        opacity: 1;
+      }
+    }
+  }
+  .cover {
+    padding-top: 100vh;
+    transition: padding 0.3s ease-in-out;
+    .cover-icon {
+      transform: scale(.95);
+    }
+  }
+}
+
+.hamburger-menu-close {
+  .header {
+    transition: height 0.15s ease-in-out;
+  }
+}
+
+
+@media only screen and (max-width: 767px) {
+  $header-height: 64px;
+  $header-margin-top: 16px;
+  $header-menu-margin-left: 0;
+
+  .header {
+    height: $header-height;
+    .header-icon {
+      margin-top: $header-margin-top;
+    }
+    .menu-left,
+    .menu-right {
+      margin-top: $header-margin-top;
+      .menu-link {
+        margin-left: $header-menu-margin-left;
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+    }
+    .menu-right {
+      .github {
+        margin-left: 16px + $header-menu-margin-left;
+      }
+    }
+  }
+  .hamburger-menu {
+
+  }
+
+}
+
+@media only screen and (max-width: 480px) {
+  .header {
+    .header-icon {
+    }
+    .menu-left,
+    .menu-right {
+      .menu-link {
+
+      }
+    }
+    .menu-right {
+      .github {
+
+      }
+    }
+    .hamburger-menu {
+
+    }
+
+  }
+
+}

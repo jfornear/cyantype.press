@@ -1,0 +1,13 @@
+User-Agent: *
+Disallow: /api/
+Disallow: /admin/
+Disallow: /account
+Disallow: /success
+Disallow: /cancel
+Disallow: /join?next=*
+Disallow: /login?next=*
+
+User-agent: Twitterbot
+Disallow:
+
+Sitemap: https://learndjangoreact.com/sitemap.xml

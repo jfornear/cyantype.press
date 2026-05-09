@@ -1,0 +1,105 @@
+.toast-container {
+  display: block;
+  position: fixed;
+  z-index: 1001;
+  //width: 100%;
+  //top: 0;
+  //top: $header-height-desktop;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.toast-overlay {
+  display: block;
+  position: absolute;
+  z-index: 9;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  background-color: transparent;
+  overflow: hidden;
+  -webkit-transition: background-color 150ms ease-out;
+  transition: background-color 150ms ease-out;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+.toast {
+  position: absolute;
+  width: 100%;
+  margin: 0 auto;
+  z-index: 9;
+  text-align: center;
+  .toast-inner {
+    display: inline-block;
+    background: rgba(21,30,36,.9);
+    border: 1px solid rgba(21,30,36,1);
+    padding: 7px 0 7px;
+    width: 100%;
+    font-size: 14px;
+    line-height: 16px;
+    font-weight: 400;
+    color: white;
+    box-shadow: 0 1px 6px rgba(21,30,36,.2);
+  }
+  .toast-image-thumb {
+    display: inline-block;
+    float: left;
+    margin-right: 16px;
+    background-size: cover;
+    width: 48px;
+    height: 30px;
+    margin-left: -12px;
+    margin-top: -7px;
+    margin-bottom: -7px;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  &.toast-bottom {
+    left: 24px;
+    bottom: 24px;
+    text-align: left;
+    .toast-inner {
+      border-radius: 10px;
+      width: auto;
+      padding: 14px 20px 16px;
+    }
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .toast-container {
+    bottom: 24px;
+  }
+
+  .tabbar-menu .toast-container {
+    bottom: calc(56px + env(safe-area-inset-bottom));
+  }
+
+  .toast-overlay {
+    top: 0;
+    bottom: 0;
+  }
+
+  .toast {
+    &.toast-bottom {
+      left: 16px;
+      bottom: 16px;
+      right: 16px;
+      text-align: left;
+      .toast-inner {
+        border-radius: 10px;
+        width: calc(100% - 74px);
+        padding: 14px 20px 15px;
+      }
+    }
+    .toast-image-thumb {
+      width: 49px;
+      height: 31px;
+      margin-bottom: -8px;
+    }
+  }
+
+}
