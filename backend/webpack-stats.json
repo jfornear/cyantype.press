@@ -1,0 +1,61 @@
+{
+  "status": "done",
+  "assets": {
+    "app-b235916718bc079bc897.js": {
+      "name": "app-b235916718bc079bc897.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/app-b235916718bc079bc897.js",
+      "publicPath": "/static/bundles/app-b235916718bc079bc897.js"
+    },
+    "static/fonts/graphik/Graphik-Medium-Web.woff": {
+      "name": "static/fonts/graphik/Graphik-Medium-Web.woff",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/static/fonts/graphik/Graphik-Medium-Web.woff",
+      "publicPath": "/static/bundles/static/fonts/graphik/Graphik-Medium-Web.woff"
+    },
+    "static/fonts/graphik/Graphik-Medium-Web.woff2": {
+      "name": "static/fonts/graphik/Graphik-Medium-Web.woff2",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/static/fonts/graphik/Graphik-Medium-Web.woff2",
+      "publicPath": "/static/bundles/static/fonts/graphik/Graphik-Medium-Web.woff2"
+    },
+    "static/fonts/graphik/Graphik-Regular-Web.woff": {
+      "name": "static/fonts/graphik/Graphik-Regular-Web.woff",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/static/fonts/graphik/Graphik-Regular-Web.woff",
+      "publicPath": "/static/bundles/static/fonts/graphik/Graphik-Regular-Web.woff"
+    },
+    "static/fonts/graphik/Graphik-Regular-Web.woff2": {
+      "name": "static/fonts/graphik/Graphik-Regular-Web.woff2",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/static/fonts/graphik/Graphik-Regular-Web.woff2",
+      "publicPath": "/static/bundles/static/fonts/graphik/Graphik-Regular-Web.woff2"
+    },
+    "static/fonts/graphik/Graphik-Semibold-Web.woff": {
+      "name": "static/fonts/graphik/Graphik-Semibold-Web.woff",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/static/fonts/graphik/Graphik-Semibold-Web.woff",
+      "publicPath": "/static/bundles/static/fonts/graphik/Graphik-Semibold-Web.woff"
+    },
+    "static/fonts/graphik/Graphik-Semibold-Web.woff2": {
+      "name": "static/fonts/graphik/Graphik-Semibold-Web.woff2",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/static/fonts/graphik/Graphik-Semibold-Web.woff2",
+      "publicPath": "/static/bundles/static/fonts/graphik/Graphik-Semibold-Web.woff2"
+    },
+    "parakeet_web_static_js_components_AccountModal_js-b235916718bc079bc897.js": {
+      "name": "parakeet_web_static_js_components_AccountModal_js-b235916718bc079bc897.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/parakeet_web_static_js_components_AccountModal_js-b235916718bc079bc897.js",
+      "publicPath": "/static/bundles/parakeet_web_static_js_components_AccountModal_js-b235916718bc079bc897.js"
+    },
+    "parakeet_web_static_js_components_UpgradeModal_js-b235916718bc079bc897.js": {
+      "name": "parakeet_web_static_js_components_UpgradeModal_js-b235916718bc079bc897.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/parakeet_web_static_js_components_UpgradeModal_js-b235916718bc079bc897.js",
+      "publicPath": "/static/bundles/parakeet_web_static_js_components_UpgradeModal_js-b235916718bc079bc897.js"
+    },
+    "vendors-node_modules_react-modal_lib_index_js-b235916718bc079bc897.js": {
+      "name": "vendors-node_modules_react-modal_lib_index_js-b235916718bc079bc897.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/bundles/vendors-node_modules_react-modal_lib_index_js-b235916718bc079bc897.js",
+      "publicPath": "/static/bundles/vendors-node_modules_react-modal_lib_index_js-b235916718bc079bc897.js"
+    }
+  },
+  "chunks": {
+    "app": [
+      "app-b235916718bc079bc897.js"
+    ]
+  },
+  "publicPath": "/static/bundles/"
+}

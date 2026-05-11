@@ -5,7 +5,7 @@ later ones depend on the earlier ones.
 
 ## 1. Rotate the leaked SendGrid API key
 
-The previous codebase had a SendGrid API key hardcoded in `parakeet/web/tasks.py`.
+The previous codebase had a SendGrid API key hardcoded in `backend/web/tasks.py`.
 Treat it as compromised:
 
 1. SendGrid dashboard → Settings → API Keys → revoke the old key
@@ -21,7 +21,7 @@ Set on Heroku (and locally in `.env`):
   Without this, paying users see "Discord is not configured" on the account
   page and the welcome email falls back to the manual reply-to-this-email path.
 
-The full list of env vars the app expects is in `parakeet/.env.example`.
+The full list of env vars the app expects is in `backend/.env.example`.
 
 ## 3. Database migration (automatic on Heroku)
 

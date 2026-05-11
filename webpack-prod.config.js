@@ -5,7 +5,7 @@ const BundleTracker = require('webpack-bundle-tracker');
 const { CleanWebpackPlugin } = require('clean-webpack-plugin');
 const Dotenv = require('dotenv-webpack');
 
-config.output.path = path.resolve('./parakeet/web/static/prod/');
+config.output.path = path.resolve('./backend/web/static/prod/');
 config.output.publicPath = 'https://d1y53h0rs2bp6k.cloudfront.net/static/prod/'
 
 config.plugins = [
@@ -18,7 +18,7 @@ config.plugins = [
   }),
   new Dotenv(),
   new BundleTracker({
-    filename: './parakeet/webpack-stats-prod.json',
+    filename: './backend/webpack-stats-prod.json',
   }),
   new CleanWebpackPlugin(),
 ]

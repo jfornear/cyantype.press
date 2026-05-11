@@ -1,0 +1,17 @@
+{
+  "android_package_name":"press.cyantype",
+  "background_color":"#fff",
+  "display":"standalone",
+  "icons":[
+    {
+      "src":"https://d1y53h0rs2bp6k.cloudfront.net/static/img/learndjangoreact-192x192.png",
+      "sizes":"192x192",
+      "type":"image/png"
+    }
+  ],
+  "name":"Cyantype",
+  "orientation":"portrait",
+  "short_name":"Cyantype",
+  "start_url":"/?utm_source=homescreen_icon",
+  "theme_color":"#FFFFFF"
+}

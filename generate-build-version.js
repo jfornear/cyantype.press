@@ -9,7 +9,7 @@ const jsonData = {
 
 var jsonContent = JSON.stringify(jsonData);
 
-fs.writeFile('./parakeet/meta.json', jsonContent, 'utf8', function(err) {
+fs.writeFile('./backend/meta.json', jsonContent, 'utf8', function(err) {
   if (err) {
     console.log('An error occured while writing JSON Object to meta.json');
     return console.log(err);

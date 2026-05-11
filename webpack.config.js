@@ -11,20 +11,20 @@ module.exports = {
   entry: {
     app: [
       'react-app-polyfill/stable',
-      './parakeet/web/static/js/index.js',
+      './backend/web/static/js/index.js',
     ]
 
   },
 
   output: {
-      path: path.resolve('./parakeet/web/static/bundles/'),
+      path: path.resolve('./backend/web/static/bundles/'),
       filename: "[name]-[fullhash].js",
       publicPath: '/static/bundles/',
   },
 
   plugins: [
     new Dotenv({
-      path: './parakeet/.env',
+      path: './backend/.env',
       safe: true,
       allowEmptyValues: true,
       systemvars: true,
@@ -32,7 +32,7 @@ module.exports = {
       defaults: false
     }),
     new BundleTracker({
-      filename: './parakeet/webpack-stats.json',
+      filename: './backend/webpack-stats.json',
     }),
     new CleanWebpackPlugin()
   ],
@@ -55,7 +55,7 @@ module.exports = {
               implementation: require('sass'),
               sassOptions: {
                 indentWidth: 2,
-                includePaths: ['./parakeet/web/static/scss'],
+                includePaths: ['./backend/web/static/scss'],
               },
             },
           },
@@ -87,6 +87,6 @@ module.exports = {
   },
   resolve: {
     extensions: ['*', '.js', '.jsx', '.css'],
-    modules: ['node_modules', './parakeet/web/static',]
+    modules: ['node_modules', './backend/web/static',]
   }
 };

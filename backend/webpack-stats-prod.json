@@ -1,0 +1,376 @@
+{
+  "status": "done",
+  "assets": {
+    "app-0cb281387d377102a132.js": {
+      "name": "app-0cb281387d377102a132.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/app-0cb281387d377102a132.js",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/app-0cb281387d377102a132.js"
+    },
+    "static/fonts/graphik/Graphik-Medium-Web.woff": {
+      "name": "static/fonts/graphik/Graphik-Medium-Web.woff",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/fonts/graphik/Graphik-Medium-Web.woff",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/fonts/graphik/Graphik-Medium-Web.woff"
+    },
+    "static/fonts/graphik/Graphik-Medium-Web.woff2": {
+      "name": "static/fonts/graphik/Graphik-Medium-Web.woff2",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/fonts/graphik/Graphik-Medium-Web.woff2",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/fonts/graphik/Graphik-Medium-Web.woff2"
+    },
+    "static/fonts/graphik/Graphik-Regular-Web.woff": {
+      "name": "static/fonts/graphik/Graphik-Regular-Web.woff",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/fonts/graphik/Graphik-Regular-Web.woff",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/fonts/graphik/Graphik-Regular-Web.woff"
+    },
+    "static/fonts/graphik/Graphik-Regular-Web.woff2": {
+      "name": "static/fonts/graphik/Graphik-Regular-Web.woff2",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/fonts/graphik/Graphik-Regular-Web.woff2",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/fonts/graphik/Graphik-Regular-Web.woff2"
+    },
+    "static/fonts/graphik/Graphik-Semibold-Web.woff": {
+      "name": "static/fonts/graphik/Graphik-Semibold-Web.woff",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/fonts/graphik/Graphik-Semibold-Web.woff",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/fonts/graphik/Graphik-Semibold-Web.woff"
+    },
+    "static/fonts/graphik/Graphik-Semibold-Web.woff2": {
+      "name": "static/fonts/graphik/Graphik-Semibold-Web.woff2",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/fonts/graphik/Graphik-Semibold-Web.woff2",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/fonts/graphik/Graphik-Semibold-Web.woff2"
+    },
+    "static/img/flow-cancel-paid-subscribers-1.png?[fullhash]": {
+      "name": "static/img/flow-cancel-paid-subscribers-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-cancel-paid-subscribers-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-cancel-paid-subscribers-1.png?[fullhash]"
+    },
+    "static/img/flow-cancel-paid-subscribers-1@2x.png?[fullhash]": {
+      "name": "static/img/flow-cancel-paid-subscribers-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-cancel-paid-subscribers-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-cancel-paid-subscribers-1@2x.png?[fullhash]"
+    },
+    "static/img/flow-cancel-paid-subscribers-1@3x.png?[fullhash]": {
+      "name": "static/img/flow-cancel-paid-subscribers-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-cancel-paid-subscribers-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-cancel-paid-subscribers-1@3x.png?[fullhash]"
+    },
+    "static/img/flow-cancel-paid-subscribers-1@4x.png?[fullhash]": {
+      "name": "static/img/flow-cancel-paid-subscribers-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-cancel-paid-subscribers-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-cancel-paid-subscribers-1@4x.png?[fullhash]"
+    },
+    "static/img/flow-read-anonymous-users-1.png?[fullhash]": {
+      "name": "static/img/flow-read-anonymous-users-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-read-anonymous-users-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-read-anonymous-users-1.png?[fullhash]"
+    },
+    "static/img/flow-read-anonymous-users-1@2x.png?[fullhash]": {
+      "name": "static/img/flow-read-anonymous-users-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-read-anonymous-users-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-read-anonymous-users-1@2x.png?[fullhash]"
+    },
+    "static/img/flow-read-anonymous-users-1@3x.png?[fullhash]": {
+      "name": "static/img/flow-read-anonymous-users-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-read-anonymous-users-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-read-anonymous-users-1@3x.png?[fullhash]"
+    },
+    "static/img/flow-read-anonymous-users-1@4x.png?[fullhash]": {
+      "name": "static/img/flow-read-anonymous-users-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-read-anonymous-users-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-read-anonymous-users-1@4x.png?[fullhash]"
+    },
+    "static/img/flow-write-authors-1.png?[fullhash]": {
+      "name": "static/img/flow-write-authors-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-write-authors-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-write-authors-1.png?[fullhash]"
+    },
+    "static/img/flow-write-authors-1@2x.png?[fullhash]": {
+      "name": "static/img/flow-write-authors-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-write-authors-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-write-authors-1@2x.png?[fullhash]"
+    },
+    "static/img/flow-write-authors-1@3x.png?[fullhash]": {
+      "name": "static/img/flow-write-authors-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-write-authors-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-write-authors-1@3x.png?[fullhash]"
+    },
+    "static/img/flow-write-authors-1@4x.png?[fullhash]": {
+      "name": "static/img/flow-write-authors-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/flow-write-authors-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/flow-write-authors-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-dashboard-authors-1.png?[fullhash]": {
+      "name": "static/img/wireframe-dashboard-authors-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-dashboard-authors-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-dashboard-authors-1.png?[fullhash]"
+    },
+    "static/img/wireframe-dashboard-authors-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-dashboard-authors-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-dashboard-authors-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-dashboard-authors-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-dashboard-authors-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-dashboard-authors-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-dashboard-authors-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-dashboard-authors-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-dashboard-authors-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-dashboard-authors-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-dashboard-authors-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-dashboard-authors-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-edit-post-1.png?[fullhash]": {
+      "name": "static/img/wireframe-edit-post-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-edit-post-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-edit-post-1.png?[fullhash]"
+    },
+    "static/img/wireframe-edit-post-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-edit-post-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-edit-post-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-edit-post-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-edit-post-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-edit-post-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-edit-post-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-edit-post-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-edit-post-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-edit-post-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-edit-post-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-edit-post-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-new-post-1.png?[fullhash]": {
+      "name": "static/img/wireframe-new-post-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-new-post-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-new-post-1.png?[fullhash]"
+    },
+    "static/img/wireframe-new-post-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-new-post-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-new-post-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-new-post-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-new-post-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-new-post-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-new-post-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-new-post-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-new-post-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-new-post-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-new-post-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-new-post-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-anonymous-users-1.png?[fullhash]": {
+      "name": "static/img/wireframe-post-anonymous-users-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-anonymous-users-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-anonymous-users-1.png?[fullhash]"
+    },
+    "static/img/wireframe-post-anonymous-users-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-anonymous-users-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-anonymous-users-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-anonymous-users-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-anonymous-users-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-anonymous-users-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-anonymous-users-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-anonymous-users-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-anonymous-users-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-anonymous-users-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-anonymous-users-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-anonymous-users-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-authors-1.png?[fullhash]": {
+      "name": "static/img/wireframe-post-authors-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-authors-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-authors-1.png?[fullhash]"
+    },
+    "static/img/wireframe-post-authors-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-authors-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-authors-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-authors-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-authors-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-authors-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-authors-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-authors-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-authors-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-authors-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-authors-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-authors-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-paid-subscribers-1.png?[fullhash]": {
+      "name": "static/img/wireframe-post-paid-subscribers-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-paid-subscribers-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-paid-subscribers-1.png?[fullhash]"
+    },
+    "static/img/wireframe-post-paid-subscribers-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-paid-subscribers-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-paid-subscribers-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-paid-subscribers-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-paid-subscribers-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-paid-subscribers-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-paid-subscribers-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-paid-subscribers-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-paid-subscribers-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-paid-subscribers-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-paid-subscribers-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-paid-subscribers-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-settings-1.png?[fullhash]": {
+      "name": "static/img/wireframe-post-settings-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-settings-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-settings-1.png?[fullhash]"
+    },
+    "static/img/wireframe-post-settings-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-settings-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-settings-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-settings-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-settings-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-settings-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-settings-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-settings-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-post-settings-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-post-settings-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-post-settings-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-post-settings-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-preview-anonymous-users-1.png?[fullhash]": {
+      "name": "static/img/wireframe-preview-anonymous-users-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-preview-anonymous-users-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-preview-anonymous-users-1.png?[fullhash]"
+    },
+    "static/img/wireframe-preview-anonymous-users-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-preview-anonymous-users-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-preview-anonymous-users-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-preview-anonymous-users-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-preview-anonymous-users-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-preview-anonymous-users-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-preview-anonymous-users-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-preview-anonymous-users-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-preview-anonymous-users-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-preview-anonymous-users-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-preview-anonymous-users-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-preview-anonymous-users-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-preview-subscribers-1.png?[fullhash]": {
+      "name": "static/img/wireframe-preview-subscribers-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-preview-subscribers-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-preview-subscribers-1.png?[fullhash]"
+    },
+    "static/img/wireframe-preview-subscribers-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-preview-subscribers-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-preview-subscribers-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-preview-subscribers-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-preview-subscribers-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-preview-subscribers-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-preview-subscribers-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-preview-subscribers-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-preview-subscribers-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-preview-subscribers-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-preview-subscribers-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-preview-subscribers-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-subscribe-anonymous-users-1.png?[fullhash]": {
+      "name": "static/img/wireframe-subscribe-anonymous-users-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-subscribe-anonymous-users-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-subscribe-anonymous-users-1.png?[fullhash]"
+    },
+    "static/img/wireframe-subscribe-anonymous-users-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-subscribe-anonymous-users-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-subscribe-anonymous-users-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-subscribe-anonymous-users-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-subscribe-anonymous-users-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-subscribe-anonymous-users-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-subscribe-anonymous-users-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-subscribe-anonymous-users-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-subscribe-anonymous-users-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-subscribe-anonymous-users-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-subscribe-anonymous-users-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-subscribe-anonymous-users-1@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-subscribe-anonymous-users-2.png?[fullhash]": {
+      "name": "static/img/wireframe-subscribe-anonymous-users-2.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-subscribe-anonymous-users-2.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-subscribe-anonymous-users-2.png?[fullhash]"
+    },
+    "static/img/wireframe-subscribe-anonymous-users-2@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-subscribe-anonymous-users-2@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-subscribe-anonymous-users-2@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-subscribe-anonymous-users-2@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-subscribe-anonymous-users-2@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-subscribe-anonymous-users-2@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-subscribe-anonymous-users-2@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-subscribe-anonymous-users-2@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-subscribe-anonymous-users-2@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-subscribe-anonymous-users-2@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-subscribe-anonymous-users-2@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-subscribe-anonymous-users-2@4x.png?[fullhash]"
+    },
+    "static/img/wireframe-upgrade-subscribers-1.png?[fullhash]": {
+      "name": "static/img/wireframe-upgrade-subscribers-1.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-upgrade-subscribers-1.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-upgrade-subscribers-1.png?[fullhash]"
+    },
+    "static/img/wireframe-upgrade-subscribers-1@2x.png?[fullhash]": {
+      "name": "static/img/wireframe-upgrade-subscribers-1@2x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-upgrade-subscribers-1@2x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-upgrade-subscribers-1@2x.png?[fullhash]"
+    },
+    "static/img/wireframe-upgrade-subscribers-1@3x.png?[fullhash]": {
+      "name": "static/img/wireframe-upgrade-subscribers-1@3x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-upgrade-subscribers-1@3x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-upgrade-subscribers-1@3x.png?[fullhash]"
+    },
+    "static/img/wireframe-upgrade-subscribers-1@4x.png?[fullhash]": {
+      "name": "static/img/wireframe-upgrade-subscribers-1@4x.png?[fullhash]",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/static/img/wireframe-upgrade-subscribers-1@4x.png",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/static/img/wireframe-upgrade-subscribers-1@4x.png?[fullhash]"
+    },
+    "813-0cb281387d377102a132.js": {
+      "name": "813-0cb281387d377102a132.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/813-0cb281387d377102a132.js",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/813-0cb281387d377102a132.js"
+    },
+    "413-0cb281387d377102a132.js": {
+      "name": "413-0cb281387d377102a132.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/413-0cb281387d377102a132.js",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/413-0cb281387d377102a132.js"
+    },
+    "74-0cb281387d377102a132.js": {
+      "name": "74-0cb281387d377102a132.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/74-0cb281387d377102a132.js",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/74-0cb281387d377102a132.js"
+    },
+    "253-0cb281387d377102a132.js": {
+      "name": "253-0cb281387d377102a132.js",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/253-0cb281387d377102a132.js",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/253-0cb281387d377102a132.js"
+    },
+    "253-0cb281387d377102a132.js.LICENSE.txt": {
+      "name": "253-0cb281387d377102a132.js.LICENSE.txt",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/253-0cb281387d377102a132.js.LICENSE.txt",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/253-0cb281387d377102a132.js.LICENSE.txt"
+    },
+    "app-0cb281387d377102a132.js.LICENSE.txt": {
+      "name": "app-0cb281387d377102a132.js.LICENSE.txt",
+      "path": "/Users/jesse/code/learndjangoreact.com/parakeet/web/static/prod/app-0cb281387d377102a132.js.LICENSE.txt",
+      "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/app-0cb281387d377102a132.js.LICENSE.txt"
+    }
+  },
+  "chunks": {
+    "app": [
+      "app-0cb281387d377102a132.js"
+    ]
+  },
+  "publicPath": "https://d1y53h0rs2bp6k.cloudfront.net/static/prod/"
+}

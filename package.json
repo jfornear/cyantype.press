@@ -1,13 +1,13 @@
 {
-  "name": "learndjangoreact.com",
+  "name": "cyantype.press",
   "homepage": ".",
   "version": "1.0.3",
   "private": true,
-  "description": "Learn Django & React",
+  "description": "Cyantype",
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jfornear/learndjangoreact.com.git"
+    "url": "git+https://github.com/jfornear/cyantype.press.git"
   },
   "author": "Jesse Fornear <jesse.fornear@gmail.com> (https://jfornear.com)",
   "scripts": {
@@ -19,7 +19,7 @@
     "watch": "npm run generate-build-version && webpack --config webpack.config.js --watch --mode development"
   },
   "bugs": {
-    "url": "https://github.com/jfornear/parakeet/issues"
+    "url": "https://github.com/jfornear/cyantype.press/issues"
   },
   "browser": {
     "[module-name]": false
