@@ -112,6 +112,9 @@ const HomeLoggedOut = () => {
                   ["Open source", <CheckIcon />, <XIcon />, <CheckIcon />],
                   ["Built-in payments", <CheckIcon />, <CheckIcon />, "Plugin required"],
                   ["Email broadcasts", <CheckIcon />, <CheckIcon />, "Plugin required"],
+                  ["Email open rate tracking", <CheckIcon />, <CheckIcon />, "Plugin required"],
+                  ["Dark mode (reader)", <CheckIcon />, <XIcon />, "Theme dependent"],
+                  ["Post reactions", <CheckIcon />, <XIcon />, "Plugin required"],
                   ["One-command deploy", <CheckIcon />, "N/A", <XIcon />],
                   ["Price", "$99/year", "Free + 10%", "Hosting + plugins"],
                 ].map(([label, cyantype, substack, wp]) => (

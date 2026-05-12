@@ -160,10 +160,19 @@ const Features = () => {
                 <PricingMockup />
               </Section>
 
-              <Section id="email" label="Email" heading="Email broadcasts that look great">
-                <p>When you publish a post, SendGrid sends a full-fidelity HTML email to all confirmed subscribers. Paid-only content is gated in the email too — free subscribers get the teaser with a subscribe link.</p>
+              <Section id="email" label="Email" heading="Email broadcasts that actually land">
+                <p>When you publish a post, SendGrid sends a full-fidelity HTML email to all confirmed subscribers. Paid-only content is gated in the email too — free subscribers get the teaser with a subscribe link. Deliverability features are all on by default.</p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '16px' }}>
-                  {['Automatic broadcast on publish — no manual send step', 'Paywalled content gated in email for free subscribers', 'Confirmation, welcome, and cancellation flows included', 'Custom accent color and branding in every email'].map(f => (
+                  {[
+                    'Automatic broadcast on publish — no manual send step',
+                    'Paywalled content gated in email for free subscribers',
+                    'Unsubscribe header (RFC 2369 / 8058) — Gmail shows the native Unsubscribe button',
+                    'Hard bounce + spam report suppression via SendGrid webhooks',
+                    'Email open rate tracking — per-post open % on your posts list',
+                    'Send test email — full-fidelity preview to yourself before sending',
+                    'Confirmation, welcome, and cancellation flows included',
+                    'Custom accent color and branding in every email',
+                  ].map(f => (
                     <div key={f} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}><CheckIcon /><span style={{ color: '#444' }}>{f}</span></div>
                   ))}
                 </div>
@@ -184,6 +193,38 @@ const Features = () => {
                 <p>Readers can leave comments on posts. Every comment hits a moderation queue — you approve or reject from the Django admin. Threaded replies go one level deep. Comment counts appear on post cards so readers can see which posts are generating discussion.</p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '16px' }}>
                   {['Approve/reject queue in Django admin', 'Threaded replies, one level deep', 'Comment count on post cards', 'Honeypot spam protection'].map(f => (
+                    <div key={f} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}><CheckIcon /><span style={{ color: '#444' }}>{f}</span></div>
+                  ))}
+                </div>
+              </Section>
+
+              <Section id="reader-experience" label="Reader UX" heading="Built for readers, not just writers">
+                <p>Dark mode works automatically for readers who prefer it — no JavaScript, no toggle, just a CSS media query. Post reactions let readers express themselves without creating an account. The newsletter archive paginates cleanly and is search-engine friendly.</p>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '16px' }}>
+                  {[
+                    'Dark mode via prefers-color-scheme — no JS, no toggle',
+                    'Thumbs-up / heart reactions on posts — anonymous, IP-based',
+                    'Newsletter archive with prev/next pagination and ?page= URLs',
+                    'Post cover image rendered as full-width hero',
+                    'Paywall status persisted in a signed cookie — survives browser restarts',
+                  ].map(f => (
+                    <div key={f} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}><CheckIcon /><span style={{ color: '#444' }}>{f}</span></div>
+                  ))}
+                </div>
+              </Section>
+
+              <Section id="admin-ops" label="Admin & Ops" heading="Admin tools that scale with you">
+                <p>The admin panel isn't an afterthought. Search posts by title or excerpt, duplicate any post in one click, and move posts to a trash view before permanent deletion. A Celery task monitor shows recent broadcast jobs so you can debug failures without SSH.</p>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '16px' }}>
+                  {[
+                    'Admin post search — filter by title or excerpt',
+                    'Post duplication — create a draft copy, navigate there instantly',
+                    'Soft delete / trash — restore or permanently delete from /admin/posts?status=deleted',
+                    'Celery task monitor at /admin/tasks — inspect failed jobs',
+                    'Health check at /health/ — DB + Redis + Celery status for uptime monitors',
+                    'Live word count in the editor toolbar',
+                    'Cmd+Shift+P keyboard shortcut to open the publish dialog',
+                  ].map(f => (
                     <div key={f} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}><CheckIcon /><span style={{ color: '#444' }}>{f}</span></div>
                   ))}
                 </div>
