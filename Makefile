@@ -1,4 +1,4 @@
-.PHONY: help run webpack migrate makemigrations superuser shell test \
+.PHONY: help dev dev-superuser run webpack migrate makemigrations superuser shell test \
         build-frontend deploy logs shell-prod migrate-prod config
 
 # ── Config ─────────────────────────────────────────────────────────────────────
@@ -30,6 +30,12 @@ help:
 	@echo "  make config           Show Heroku config vars"
 
 # ── Local development ──────────────────────────────────────────────────────────
+dev:
+	docker compose up --build
+
+dev-superuser:
+	docker compose exec django python backend/manage.py createsuperuser
+
 run:
 	cd $(DJANGO_DIR) && python manage.py runserver $(DJANGO_PORT)
 

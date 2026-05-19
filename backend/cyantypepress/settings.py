@@ -64,13 +64,15 @@ else:
     CORS_ALLOWED_ORIGINS = [
         'https://*.ngrok.io',
         'http://localhost:8000',
-        'http://127.0.0.1:800'
+        'http://localhost:8002',
+        'http://127.0.0.1:8002',
     ]
     # CORS_ALLOW_ALL_ORIGINS = True
     CSRF_TRUSTED_ORIGINS = [
         'https://*.ngrok.io',
         'http://localhost:8000',
-        'http://127.0.0.1:800'
+        'http://localhost:8002',
+        'http://127.0.0.1:8002',
     ]
     CORS_ALLOW_CREDENTIALS = True
 
@@ -85,8 +87,8 @@ else:
     SECRET_KEY = config['SECRET_KEY']
     SENDGRID_SANDBOX_MODE_IN_DEBUG=False
     DATABASE_URL='postgres:///cyantypepress'
-    CELERY_BROKER_URL = config['REDIS_URL']
-    CELERY_RESULT_BACKEND = config['REDIS_URL']
+    CELERY_BROKER_URL = os.environ.get('REDIS_URL', config['REDIS_URL'])
+    CELERY_RESULT_BACKEND = os.environ.get('REDIS_URL', config['REDIS_URL'])
     SENDGRID_API_KEY = config['SENDGRID_API_KEY']
     AWS_ACCESS_KEY_ID = config['AWS_ACCESS_KEY_ID']
     AWS_SECRET_ACCESS_KEY = config['AWS_SECRET_ACCESS_KEY']
