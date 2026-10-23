@@ -37,8 +37,13 @@ def create_user_profile(sender, instance, created, **kwargs):
         Profile.objects.create(user=instance)
         gravatar_url = "https://www.gravatar.com/avatar/" + hashlib.md5(instance.email.lower().encode("utf-8")).hexdigest() + "?"
         gravatar_url += urllib.parse.urlencode({'d':"https://cyantype-press.s3.us-east-1.amazonaws.com/media/avatars/default-avatar-1.png", 's':str(128)})
-        avatar_image_url = urllib.request.urlretrieve(gravatar_url)
-        instance.profile.avatar.save('avatar-' + str(instance.id) + '.jpg', open(avatar_image_url[0], 'rb'))
+        try:
+            avatar_image_url = urllib.request.urlretrieve(gravatar_url)
+            instance.profile.avatar.save('avatar-' + str(instance.id) + '.jpg', open(avatar_image_url[0], 'rb'))
+        except Exception as e:
+            # Avatar is best-effort: signup must not fail when Gravatar or the
+            # S3 default image is unreachable.
+            print(f"Avatar fetch failed for user {instance.id}: {e}")
         # send_welcome_email_task.delay(email=str(instance.email), avatar=str(instance.profile.avatar.url))
 
 @receiver(post_save, sender=User)
