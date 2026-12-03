@@ -13,7 +13,7 @@ django-extra-fields==3.0.2
 pytz==2022.1
 django-cors-headers==3.12.0
 dj-rest-auth==2.2.4
-django-allauth==0.50.0
+django-allauth==65.14.1
 celery==5.3.6
 Pillow==10.4.0
 twython==3.9.1
