@@ -21,7 +21,7 @@ sendgrid==6.9.7
 django-sendgrid-v5==1.2.0
 djangorestframework-simplejwt==5.2.0
 stripe==3.4.0
-redis==4.3.4
+redis==4.4.4
 
 # pkg_resources shim for legacy packages (dj-rest-auth 2.x) on Python 3.12
 setuptools<81
